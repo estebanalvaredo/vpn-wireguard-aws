@@ -1,0 +1,6 @@
+aws_region       = "eu-west-1"
+instance_type    = "t2.micro"
+server_name      = "vpn-wg-server-tf"
+admin_ip         = "YOUR_PUBLIC_IP/32"
+client_public_key = "YOUR_CLIENT_PUBLIC_KEY"
+ssh_key_name     = "vpn-wg-key-01"

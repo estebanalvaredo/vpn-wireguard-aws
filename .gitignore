@@ -1,0 +1,18 @@
+# Sensitive files
+*.key
+*.pem
+client*.conf
+
+# Terraform local state + providers
+.terraform/
+terraform/.terraform/
+terraform.tfstate
+terraform.tfstate.*
+.terraform.lock.hcl
+terraform/terraform.tfvars
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
